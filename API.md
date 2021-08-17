@@ -23,7 +23,16 @@ BtWTodo.ToggleMainFrame()
 
 ### BtWTodo.RegisterTodo
 ```lua
-BtWTodo.RegisterTodo(tbl)
+BtWTodo.RegisterTodo({
+    id = "", -- Unique key for registered to-dos, must be a string
+    name = "",
+    states = { -- List of state descriptors
+    },
+    completed = "",
+    text = "",
+    tooltip = "",
+    click = "",
+})
 ```
 ### BtWTodo.RegisterTodos
 ```lua
