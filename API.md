@@ -24,7 +24,6 @@ BtWTodo.ToggleMainFrame()
 ## Types
 
 ### TodoDescriptor
-
 ```lua
 {
     id = "", -- Unique key for registered to-dos, must be a string
@@ -36,6 +35,9 @@ BtWTodo.ToggleMainFrame()
     tooltip = "",
     click = "",
 }
+```
+### StateDriver
+```lua
 ```
 
 ## Functions
@@ -55,7 +57,7 @@ name : string = BtWTodo.GetTodoName(id : string | number)
 Throws an error if the requested to-do does not exist.
 ### BtWTodo.CreateTodo
 ```lua
-BtWTodo.CreateTodo(tbl)
+todo : StateDriver = BtWTodo.CreateTodo(tbl : TodoDescriptor)
 ```
 ### BtWTodo.CreateTodoByID
 ```lua
