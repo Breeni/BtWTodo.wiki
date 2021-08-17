@@ -8,15 +8,15 @@ BtWTodo.TriggerEvent(event, ...)
 ```
 ### BtWTodo.OpenConfiguration
 ```lua
-function BtWTodo.OpenConfiguration()
+BtWTodo.OpenConfiguration()
 ```
 ### BtWTodo.ToggleSmallFrame
 ```lua
-function BtWTodo.ToggleSmallFrame()
+BtWTodo.ToggleSmallFrame()
 ```
 ### BtWTodo.ToggleMainFrame
 ```lua
-function BtWTodo.ToggleMainFrame()
+BtWTodo.ToggleMainFrame()
 ```
 
 ## Todos
