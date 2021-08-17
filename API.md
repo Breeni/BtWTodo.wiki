@@ -21,6 +21,8 @@ BtWTodo.ToggleMainFrame()
 
 # Todos
 
+## Functions
+
 ### BtWTodo.RegisterTodo
 ```lua
 BtWTodo.RegisterTodo({
