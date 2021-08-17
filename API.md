@@ -1,6 +1,6 @@
 BtWTodo contains an api for interacting with and extending the addon.
 
-## General
+# General
 
 ### BtWTodo.TriggerEvent
 ```lua
@@ -19,7 +19,7 @@ BtWTodo.ToggleSmallFrame()
 BtWTodo.ToggleMainFrame()
 ```
 
-## Todos
+# Todos
 
 ### BtWTodo.RegisterTodo
 ```lua
@@ -52,7 +52,7 @@ BtWTodo.CreateTodo(tbl)
 BtWTodo.CreateTodoByID(id)
 ```
 
-## Categories
+# Categories
 
 ### BtWTodo.RegisterCategory
 ### BtWTodo.RegisterCategories
@@ -61,12 +61,12 @@ BtWTodo.CreateTodoByID(id)
 ### BtWTodo.UpdateCategory
 ### BtWTodo.ResetCategory
 
-## Lists
+# Lists
 
 ### BtWTodo.RegisterList
 ### BtWTodo.RegisterLists
 
-## State Providers
+# State Providers
 
 ### BtWTodo.CreateBasicStateProvider
 ### BtWTodo.RegisterStateProvider
