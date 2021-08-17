@@ -46,7 +46,7 @@ BtWTodo.RegisterTodo(tbl : TodoDescriptor)
 ```
 ### BtWTodo.RegisterTodos
 ```lua
-BtWTodo.RegisterTodos(list)
+BtWTodo.RegisterTodos(list : [TodoDescriptor])
 ```
 ### BtWTodo.GetTodoName
 ```lua
