@@ -14,6 +14,7 @@ BtWTodo contains an api for interacting with and extending the addon.
 ### BtWTodo.RegisterTodos
 ### BtWTodo.GetTodo
 ### BtWTodo.GetTodoName
+### BtWTodo.CreateTodo
 ### BtWTodo.CreateTodoByID
 
 ## Categories
@@ -26,5 +27,13 @@ BtWTodo contains an api for interacting with and extending the addon.
 ### BtWTodo.ResetCategory
 
 ## Lists
+
+### BtWTodo.RegisterList
+### BtWTodo.RegisterLists
+
+## State Providers
+
+### BtWTodo.CreateBasicStateProvider
+### BtWTodo.RegisterStateProvider
 
 
