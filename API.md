@@ -50,7 +50,7 @@ BtWTodo.RegisterTodos(list : [TodoDescriptor])
 ```
 ### BtWTodo.GetTodoName
 ```lua
-name : string = BtWTodo.GetTodoName(id)
+name : string = BtWTodo.GetTodoName(id : string | number)
 ```
 Throws an error if the requested to-do does not exist.
 ### BtWTodo.CreateTodo
