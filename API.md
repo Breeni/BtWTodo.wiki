@@ -31,8 +31,9 @@ BtWTodo.RegisterTodos(list)
 ```
 ### BtWTodo.GetTodoName
 ```lua
-BtWTodo.GetTodoName(id)
+name = BtWTodo.GetTodoName(id)
 ```
+Throws an error if the requested to-do does not exist.
 ### BtWTodo.CreateTodo
 ```lua
 BtWTodo.CreateTodo(tbl)
