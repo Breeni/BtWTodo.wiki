@@ -21,11 +21,12 @@ BtWTodo.ToggleMainFrame()
 
 # Todos
 
-## Functions
+## Types
 
-### BtWTodo.RegisterTodo
+### TodoDescriptor
+
 ```lua
-BtWTodo.RegisterTodo({
+{
     id = "", -- Unique key for registered to-dos, must be a string
     name = "",
     states = { -- List of state descriptors
@@ -34,7 +35,14 @@ BtWTodo.RegisterTodo({
     text = "",
     tooltip = "",
     click = "",
-})
+}
+```
+
+## Functions
+
+### BtWTodo.RegisterTodo
+```lua
+BtWTodo.RegisterTodo(tbl : TodoDescriptor)
 ```
 ### BtWTodo.RegisterTodos
 ```lua
