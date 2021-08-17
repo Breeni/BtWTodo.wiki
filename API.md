@@ -22,11 +22,25 @@ BtWTodo.ToggleMainFrame()
 ## Todos
 
 ### BtWTodo.RegisterTodo
+```lua
+BtWTodo.RegisterTodo(tbl)
+```
 ### BtWTodo.RegisterTodos
-### BtWTodo.GetTodo
+```lua
+BtWTodo.RegisterTodos(list)
+```
 ### BtWTodo.GetTodoName
+```lua
+BtWTodo.GetTodoName(id)
+```
 ### BtWTodo.CreateTodo
+```lua
+BtWTodo.CreateTodo(tbl)
+```
 ### BtWTodo.CreateTodoByID
+```lua
+BtWTodo.CreateTodoByID(id)
+```
 
 ## Categories
 
