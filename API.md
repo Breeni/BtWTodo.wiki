@@ -65,18 +65,25 @@ BtWTodo.RegisterTodos(list)
 ```
 
 ### Parameters
+
 - `list` : array of tables
 
-### GetTodoName
+## GetTodoName
+
 ```lua
-name : string = BtWTodo.GetTodoName(id : string | number)
+name : string = BtWTodo.GetTodoName(id)
 ```
+
 Throws an error if the requested to-do does not exist.
-### CreateTodo
+
+## CreateTodo
+
 ```lua
-todo : StateDriver = BtWTodo.CreateTodo(tbl : TodoDescriptor)
+todo = BtWTodo.CreateTodo(tbl)
 ```
-### CreateTodoByID
+
+## CreateTodoByID
+
 ```lua
 BtWTodo.CreateTodoByID(id)
 ```
