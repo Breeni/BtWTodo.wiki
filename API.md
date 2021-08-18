@@ -45,18 +45,18 @@ BtWTodo.RegisterTodo(tbl)
 ### Parameters
 
 - `tbl` : table
-  ```lua
-{
-    id = "", -- Unique key for registered to-dos, must be a string
-    name = "",
-    states = { -- List of state descriptors
-    },
-    completed = "",
-    text = "",
-    tooltip = "",
-    click = "",
-}
-```
+    ```lua
+    {
+        id = "", -- Unique key for registered to-dos, must be a string
+        name = "",
+        states = { -- List of state descriptors
+        },
+        completed = "",
+        text = "",
+        tooltip = "",
+        click = "",
+    }
+    ```
 
 ### RegisterTodos
 ```lua
