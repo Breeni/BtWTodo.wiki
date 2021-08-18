@@ -43,24 +43,24 @@ BtWTodo.ToggleMainFrame()
 
 ## Functions
 
-### BtWTodo.RegisterTodo
+### RegisterTodo
 ```lua
 BtWTodo.RegisterTodo(tbl : TodoDescriptor)
 ```
-### BtWTodo.RegisterTodos
+### RegisterTodos
 ```lua
 BtWTodo.RegisterTodos(list : [TodoDescriptor])
 ```
-### BtWTodo.GetTodoName
+### GetTodoName
 ```lua
 name : string = BtWTodo.GetTodoName(id : string | number)
 ```
 Throws an error if the requested to-do does not exist.
-### BtWTodo.CreateTodo
+### CreateTodo
 ```lua
 todo : StateDriver = BtWTodo.CreateTodo(tbl : TodoDescriptor)
 ```
-### BtWTodo.CreateTodoByID
+### CreateTodoByID
 ```lua
 BtWTodo.CreateTodoByID(id)
 ```
