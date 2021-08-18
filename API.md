@@ -71,10 +71,14 @@ BtWTodo.RegisterTodos(list)
 ## GetTodoName
 
 ```lua
-name : string = BtWTodo.GetTodoName(id)
+name = BtWTodo.GetTodoName(id)
 ```
 
 Throws an error if the requested to-do does not exist.
+
+### Returns
+
+- `name` : string
 
 ## CreateTodo
 
@@ -82,11 +86,27 @@ Throws an error if the requested to-do does not exist.
 todo = BtWTodo.CreateTodo(tbl)
 ```
 
+### Parameters
+
+- tbl : table
+
+### Returns
+
+- todo : table
+
 ## CreateTodoByID
 
 ```lua
-BtWTodo.CreateTodoByID(id)
+todo = BtWTodo.CreateTodoByID(id)
 ```
+
+### Parameters
+
+- id : string | number
+
+### Returns
+
+- todo : table
 
 # Categories
 
