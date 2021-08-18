@@ -224,6 +224,26 @@ Calls `BtWTodo.RegisterList` for each item in `items`
 
 ## CreateBasicStateProvider
 
+```lua
+provider = BtWTodo.CreateBasicStateProvider(id, name, mixin)
+```
+
+### Parameters
+
+- `id` : string
+- `name` : string
+- `mixin` : table
+
+### Returns
+
+- `provider` : BtWTodo.StateProviderMixin
+
 ## RegisterStateProvider
 
+```lua
+BtWTodo.RegisterStateProvider(provider)
+```
 
+### Parameters
+
+- `provider` : StateProviderMixin
