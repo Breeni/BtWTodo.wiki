@@ -10,7 +10,11 @@ BtWTodo.TriggerEvent(event, ...)
 
 ### Parameters
 
-1. `event` : string
+- `event` : string
+
+### Returns
+
+- None
 
 ## OpenConfiguration
 
