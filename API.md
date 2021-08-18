@@ -67,21 +67,21 @@ BtWTodo.CreateTodoByID(id)
 
 # Categories
 
-### BtWTodo.RegisterCategory
-### BtWTodo.RegisterCategories
-### BtWTodo.GetCategory
-### BtWTodo.GetCategoryByName
-### BtWTodo.UpdateCategory
-### BtWTodo.ResetCategory
+## RegisterCategory
+## RegisterCategories
+## GetCategory
+## GetCategoryByName
+## UpdateCategory
+## ResetCategory
 
 # Lists
 
-### BtWTodo.RegisterList
-### BtWTodo.RegisterLists
+## RegisterList
+## RegisterLists
 
 # State Providers
 
-### BtWTodo.CreateBasicStateProvider
-### BtWTodo.RegisterStateProvider
+## CreateBasicStateProvider
+## RegisterStateProvider
 
 
