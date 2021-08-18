@@ -7,7 +7,8 @@ BtWTodo contains an api for interacting with and extending the addon.
 BtWTodo.TriggerEvent(event, ...)
 ```
 ### Parameters
-#### `event` : string
+> `event` : string
+
 ## OpenConfiguration
 ```lua
 BtWTodo.OpenConfiguration()
