@@ -128,11 +128,60 @@ BtWTodo.RegisterCategories(list)
 
 ## GetCategory
 
+```lua
+BtWTodo.GetCategory(id)
+```
+
+### Parameters
+
+- `id` : string | number
+
+### Returns
+
+- `category` : table
+    ```lua
+    {
+        id = string | number,
+        name = string,
+        color = ColorMixin
+    }
+    ```
+
 ## GetCategoryByName
+
+```lua
+id = BtWTodo.GetCategoryByName(name)
+```
+
+### Parameters
+
+- `name` : string
+
+### Returns
+
+- `id` : string | number
 
 ## UpdateCategory
 
+```lua
+BtWTodo.UpdateCategory(id, name, color)
+```
+
+### Parameters
+
+- `id` : string | number
+- `name` : string
+- `color` : ColorMixin
+
 ## ResetCategory
+
+```lua
+BtWTodo.ResetCategory(id)
+```
+
+### Parameters
+
+- `id` : string | number
 
 # Lists
 
