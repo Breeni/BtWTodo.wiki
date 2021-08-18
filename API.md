@@ -12,10 +12,6 @@ BtWTodo.TriggerEvent(event, ...)
 
 - `event` : string
 
-### Returns
-
-- None
-
 ## OpenConfiguration
 
 ```lua
@@ -111,20 +107,43 @@ todo = BtWTodo.CreateTodoByID(id)
 # Categories
 
 ## RegisterCategory
+
+```lua
+BtWTodo.RegisterCategory(tbl)
+```
+
+### Parameters
+
+- `tbl` : table
+
 ## RegisterCategories
+
+```lua
+BtWTodo.RegisterCategories(list)
+```
+
+### Parameters
+
+- `list` : array of tables
+
 ## GetCategory
+
 ## GetCategoryByName
+
 ## UpdateCategory
+
 ## ResetCategory
 
 # Lists
 
 ## RegisterList
+
 ## RegisterLists
 
 # State Providers
 
 ## CreateBasicStateProvider
+
 ## RegisterStateProvider
 
 
