@@ -196,23 +196,29 @@ BtWTodo.RegisterList(list)
 - `list` : table
     ```lua
     {
-        id = string,
-        name = string,
-        todos = table,
+        id = "myaddon:mylist", -- the id can be any string, but must be unique
+        name = "My curated list", -- string
+        todos = { -- table
+            {
+                id = "btwtodo:itemlevel",
+                category = "btwtodo:character",
+            },
+            ...
+        }
     }
     ```
 
 ## RegisterLists
 
 ```lua
-BtWTodo.RegisterLists(tbl)
+BtWTodo.RegisterLists(items)
 ```
 
-Calls `BtWTodo.RegisterList` for each item in `tbl`
+Calls `BtWTodo.RegisterList` for each item in `items`
 
 ### Parameters
 
-- `tbl` : table
+- `items` : table
 
 # State Providers
 
