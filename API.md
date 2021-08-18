@@ -187,7 +187,32 @@ BtWTodo.ResetCategory(id)
 
 ## RegisterList
 
+```lua
+BtWTodo.RegisterList(list)
+```
+
+### Parameters
+
+- `list` : table
+    ```lua
+    {
+        id = string,
+        name = string,
+        todos = table,
+    }
+    ```
+
 ## RegisterLists
+
+```lua
+BtWTodo.RegisterLists(tbl)
+```
+
+Calls `BtWTodo.RegisterList` for each item in `tbl`
+
+### Parameters
+
+- `tbl` : table
 
 # State Providers
 
