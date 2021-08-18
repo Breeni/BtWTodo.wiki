@@ -58,10 +58,15 @@ BtWTodo.RegisterTodo(tbl)
     }
     ```
 
-### RegisterTodos
+## RegisterTodos
+
 ```lua
-BtWTodo.RegisterTodos(list : [TodoDescriptor])
+BtWTodo.RegisterTodos(list)
 ```
+
+### Parameters
+- `list` : array of tables
+
 ### GetTodoName
 ```lua
 name : string = BtWTodo.GetTodoName(id : string | number)
