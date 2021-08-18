@@ -2,19 +2,20 @@ BtWTodo contains an api for interacting with and extending the addon.
 
 # General
 
-### BtWTodo.TriggerEvent
+### TriggerEvent
 ```lua
 BtWTodo.TriggerEvent(event, ...)
 ```
-### BtWTodo.OpenConfiguration
+
+### OpenConfiguration
 ```lua
 BtWTodo.OpenConfiguration()
 ```
-### BtWTodo.ToggleSmallFrame
+### ToggleSmallFrame
 ```lua
 BtWTodo.ToggleSmallFrame()
 ```
-### BtWTodo.ToggleMainFrame
+### ToggleMainFrame
 ```lua
 BtWTodo.ToggleMainFrame()
 ```
